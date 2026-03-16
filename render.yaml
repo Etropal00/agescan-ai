@@ -1,0 +1,13 @@
+# Render Blueprint - AgeScan AI
+# https://docs.render.com/blueprint-spec
+
+services:
+  - type: web
+    name: agescan-ai
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false

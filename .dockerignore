@@ -1,0 +1,8 @@
+node_modules
+.git
+.env
+*.log
+netlify
+.cursor
+agent-transcripts
+assets
